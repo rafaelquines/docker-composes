@@ -1,0 +1,1 @@
+docker compose -f ~/personal/docker-composes/chatwoot/docker-compose.yml exec -T chatwoot bundle exec rails runner "au = AccountUser.where(user_id: User.first.id).first; au.update(role: :administrator) if au; puts au.inspect"
