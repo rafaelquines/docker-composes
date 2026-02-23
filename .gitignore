@@ -21,3 +21,5 @@ mssql/var_opt_mssql
 mssql/backups
 logs
 postgres/data/*
+
+.tmp
